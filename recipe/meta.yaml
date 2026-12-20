@@ -3,7 +3,7 @@
 
 package:
   name: r-onesamplemr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 863cede75c8d28a1c8dfc9bbca4e1d473ba08d701f5d8e8c91423702427ebb07
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
